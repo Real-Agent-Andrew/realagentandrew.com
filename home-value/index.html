@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C8YJGFEXV9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C8YJGFEXV9');</script>
 <title>What&#x27;s My Home Worth? Maryland Home Value | Andrew Raftery</title>
 <meta name="description" content="Request a free home value opinion for your Maryland home from Andrew Raftery, REALTOR® with Keller Williams KW Empower. No cost, no obligation.">
 <link rel="canonical" href="https://realagentandrew.com/home-value/">
@@ -66,9 +68,11 @@
 </div>
 </footer>
 <script>
+var FN={signup:'newsletter',value:'home_value',buyer:'buyer',seller:'seller',showing:'showing_request'};
 document.querySelectorAll('form.gform').forEach(function(f){var fr=f.nextElementSibling,th=fr.nextElementSibling,sent=false;
 f.addEventListener('submit',function(){sent=true});
-fr.addEventListener('load',function(){if(sent){f.hidden=true;f.style.display='none';th.hidden=false;th.scrollIntoView({block:'nearest'})}})});
+fr.addEventListener('load',function(){if(sent){f.hidden=true;f.style.display='none';th.hidden=false;th.scrollIntoView({block:'nearest'});
+if(!f.dataset.gaSent&&typeof gtag==='function'){f.dataset.gaSent='1';gtag('event','generate_lead',{form_name:FN[f.id]||f.id,page_path:location.pathname});}}})});
 </script>
 </body>
 </html>
