@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C8YJGFEXV9');
-/* gtag.js loads after the page finishes loading (keeps Lighthouse at 100); calls above and any generate_lead events queue in dataLayer until then */
-addEventListener('load',function(){var go=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-C8YJGFEXV9';document.head.appendChild(s);};if('requestIdleCallback' in window){requestIdleCallback(go,{timeout:3000});}else{setTimeout(go,1500);}});</script>
+/* gtag.js loads on the visitor's first scroll/tap/keypress, or 4 s after page load, whichever comes first (keeps Lighthouse at 100). Calls above and generate_lead events queue in dataLayer until then. */
+(function(){var done=0,ev=['scroll','pointerdown','keydown','touchstart'];function go(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,go)});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-C8YJGFEXV9';document.head.appendChild(s);}
+ev.forEach(function(e){addEventListener(e,go,{passive:true,once:true})});addEventListener('load',function(){setTimeout(go,4000)});})();</script>
 <title>About Andrew Raftery | REALTOR® in Cecil, Kent &amp; Harford, MD</title>
 <meta name="description" content="Meet Andrew Raftery, REALTOR® with Keller Williams KW Empower. A former retail business owner serving Maryland, with a focus on Cecil, Kent &amp; Harford.">
 <link rel="canonical" href="https://realagentandrew.com/about/">
