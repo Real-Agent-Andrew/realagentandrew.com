@@ -47,6 +47,7 @@ ev.forEach(function(e){addEventListener(e,go,{passive:true,once:true})});addEven
 <div class="frow"><div><label for="v-fn">First name</label><input id="v-fn" type="text" name="entry.1996408147" autocomplete="given-name" required></div><div><label for="v-ln">Last name</label><input id="v-ln" type="text" name="entry.2998644" autocomplete="family-name" required></div></div>
 <div class="frow"><div><label for="v-em">Email</label><input id="v-em" type="email" name="entry.151933412" autocomplete="email" required></div><div><label for="v-ph">Phone</label><input id="v-ph" type="tel" name="entry.631111696" autocomplete="tel" required></div></div>
 <label for="v-ad">Property address</label><input id="v-ad" type="text" name="entry.734547583" autocomplete="street-address" required placeholder="Street, town, MD">
+<label for="value-heard">How did you hear about me? <span class="opt">(optional)</span></label><select id="value-heard" name="entry.2073047802"><option value="">Choose one&hellip;</option><option>Google search</option><option>Google reviews</option><option>Facebook</option><option>YouTube</option><option>Friend or referral</option><option>Sign</option><option>Other</option></select><input type="hidden" class="ls-auto" name="entry.925917197" value="">
 <label class="consent"><input id="v-c" type="checkbox" name="entry.600177281" value="I agree to be contacted by Andrew Raftery about my home&#x27;s value." required> <span>I agree to be contacted by Andrew Raftery about my home&#x27;s value.</span></label>
 <button class="btn primary" type="submit">Request my home value</button>
 <p class="fine">Your information is used only to respond to your request.</p>
@@ -70,11 +71,16 @@ ev.forEach(function(e){addEventListener(e,go,{passive:true,once:true})});addEven
 </div>
 </footer>
 <script>
+(function(){try{var k='ra_ft',q=new URLSearchParams(location.search),u=['utm_source','utm_medium','utm_campaign','utm_term','utm_content'],t=JSON.parse(localStorage.getItem(k)||'null');
+if(!t||u.some(function(x){return q.get(x)})){t={landing:location.pathname,referrer:document.referrer||'(direct)',first_seen:new Date().toISOString().slice(0,10)};u.forEach(function(x){if(q.get(x))t[x]=q.get(x)});localStorage.setItem(k,JSON.stringify(t));}
+window.RA_FT=t;}catch(e){window.RA_FT={}}})();
+document.querySelectorAll('form.gform').forEach(function(f){f.addEventListener('submit',function(){var h=f.querySelector('.ls-auto');if(!h)return;var t=window.RA_FT||{},o=[];
+['utm_source','utm_medium','utm_campaign','utm_term','utm_content','referrer','landing','first_seen'].forEach(function(x){if(t[x])o.push(x+'='+t[x])});o.push('form_page='+location.pathname);h.value=o.join('; ').slice(0,500);},true)});
 var FN={signup:'newsletter',value:'home_value',buyer:'buyer',seller:'seller',showing:'showing_request'};
 document.querySelectorAll('form.gform').forEach(function(f){var fr=f.nextElementSibling,th=fr.nextElementSibling,sent=false;
 f.addEventListener('submit',function(){sent=true});
 fr.addEventListener('load',function(){if(sent){f.hidden=true;f.style.display='none';th.hidden=false;th.scrollIntoView({block:'nearest'});
-if(!f.dataset.gaSent){f.dataset.gaSent='1';gtag('event','generate_lead',{form_name:FN[f.id]||f.id,page_path:location.pathname});}}})});
+if(!f.dataset.gaSent){f.dataset.gaSent='1';var hd=f.querySelector('select[id$="-heard"]');gtag('event','generate_lead',{form_name:FN[f.id]||f.id,page_path:location.pathname,how_heard:(hd&&hd.value)||'(not set)',lead_source:((window.RA_FT||{}).utm_source||(window.RA_FT||{}).referrer||'')});}}})});
 </script>
 </body>
 </html>
