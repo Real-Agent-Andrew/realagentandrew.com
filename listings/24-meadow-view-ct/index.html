@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-C8YJGFEXV9"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C8YJGFEXV9');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C8YJGFEXV9');
+/* gtag.js loads after the page finishes loading (keeps Lighthouse at 100); calls above and any generate_lead events queue in dataLayer until then */
+addEventListener('load',function(){var go=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-C8YJGFEXV9';document.head.appendChild(s);};if('requestIdleCallback' in window){requestIdleCallback(go,{timeout:3000});}else{setTimeout(go,1500);}});</script>
 <title>24 Meadow View Ct, Elkton, MD 21921 | $829,900 | For Sale</title>
 <meta name="description" content="For sale: 24 Meadow View Ct, Elkton, MD. 6 beds, 3 full baths, 3,464 sq ft on 5.17 acres, no HOA. Listed by Andrew Raftery, REALTOR®, KW Empower.">
 <link rel="canonical" href="https://realagentandrew.com/listings/24-meadow-view-ct/">
@@ -211,7 +212,7 @@ var FN={signup:'newsletter',value:'home_value',buyer:'buyer',seller:'seller',sho
 document.querySelectorAll('form.gform').forEach(function(f){var fr=f.nextElementSibling,th=fr.nextElementSibling,sent=false;
 f.addEventListener('submit',function(){sent=true});
 fr.addEventListener('load',function(){if(sent){f.hidden=true;f.style.display='none';th.hidden=false;th.scrollIntoView({block:'nearest'});
-if(!f.dataset.gaSent&&typeof gtag==='function'){f.dataset.gaSent='1';gtag('event','generate_lead',{form_name:FN[f.id]||f.id,page_path:location.pathname});}}})});
+if(!f.dataset.gaSent){f.dataset.gaSent='1';gtag('event','generate_lead',{form_name:FN[f.id]||f.id,page_path:location.pathname});}}})});
 </script>
 </body>
 </html>
