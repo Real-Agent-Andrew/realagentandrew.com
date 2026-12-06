@@ -1,0 +1,18 @@
+/* Blog pages only (linked from /blog/ and each post). Keeps shared style.css untouched. */
+.post{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.post h2{font-size:1.4rem;margin-top:2em}
+.post h3{font-size:1.1rem;margin:1.4em 0 .2em}
+.post ul{padding-left:1.2em}.post li{margin:.5em 0}
+.post .byline{color:var(--muted);font-size:.92rem;margin:0 0 1.6em}
+.post .tbl{overflow-x:auto;margin:1.2em 0}
+.post table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:560px}
+.post th,.post td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.post th{background:var(--bg);color:var(--navy)}
+.post .faq-item{margin:0 0 1.2em}
+.post .faq-item h3{margin:1.2em 0 .2em}
+.post .faq-item p{margin:0}
+.post .signoff{margin-top:2em;padding-top:1em;border-top:1px solid var(--line);font-weight:600}
+.post .note{color:var(--muted);font-size:.9rem}
+.post .more{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--line)}
+.post .more h2{margin-top:0;font-size:1.15rem}
+.post .more ul{list-style:none;padding:0}
