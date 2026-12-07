@@ -16,3 +16,9 @@
 .post .more{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--line)}
 .post .more h2{margin-top:0;font-size:1.15rem}
 .post .more ul{list-style:none;padding:0}
+.post .post-hero{margin:0 0 1.4em}
+.post .post-hero img{display:block;width:100%;height:auto;border-radius:4px}
+.issues li.has-thumb{padding:0 0 20px}
+.issues .thumb img{display:block;width:100%;height:auto;border-radius:4px 4px 0 0}
+.issues .has-thumb time,.issues .has-thumb h3,.issues .has-thumb p{padding-left:22px;padding-right:22px}
+.issues .has-thumb time{display:block;padding-top:16px}
