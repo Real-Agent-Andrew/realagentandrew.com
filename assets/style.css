@@ -137,3 +137,35 @@ ul.expect li::before{content:"\2713";position:absolute;left:16px;top:11px;color:
 .gstars{font-size:1.3rem;margin:.2em 0}.gstars span{color:#c9a227;letter-spacing:.08em;font-size:1.5rem}
 .btn.outline{background:#fff;color:var(--navy);border:1px solid var(--navy)}
 .gcard h2::after{margin-left:auto;margin-right:auto}
+/* Dec 1 audit additions */
+.h1-sub{display:block;font-size:.5em;font-weight:600;letter-spacing:.02em;margin-top:.35em;color:#e6ebf3}
+form .req{color:var(--red);font-weight:700}
+form .hint{font-weight:400;color:var(--muted);font-size:.85em}
+.req-note{margin:0 0 4px}
+form .consent.sms{font-size:.8rem;color:var(--muted);margin:10px 0 4px}
+.flinks a{color:#fff}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:8px 0 12px}
+.rv{margin:0;background:#fff;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:4px;padding:20px 22px}
+.rv blockquote{margin:.4em 0 .6em}.rv blockquote p{margin:0}
+.rv-stars{color:#b8860b;letter-spacing:2px}
+.rv figcaption{font-size:.88rem;color:var(--muted)}
+.rv-quote{margin:0 0 12px;padding:0 0 0 14px;border-left:3px solid var(--red)}.rv-quote p{margin:0 0 .4em}.rv-quote footer{font-size:.88rem;color:var(--muted)}
+.lcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin:8px 0 12px}
+.lcard{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+.lcard:hover{border-color:var(--navy)}
+.lc-top{background:linear-gradient(135deg,var(--navy),#24406b);color:#fff;padding:22px 20px;min-height:120px;display:flex;flex-direction:column;justify-content:flex-end}
+.lc-top .tag{align-self:flex-start;background:#fff;color:var(--navy);border:0}
+.lc-price{font-size:1.8rem;font-weight:700;margin:.3em 0 0}
+.lc-body{padding:16px 20px 20px}.lc-body h3{margin:0;color:var(--navy)}.lc-body p{margin:.2em 0}.lc-stats{color:var(--muted);font-size:.92rem}
+.lc-body span{display:inline-block;margin-top:8px;font-weight:700;color:var(--navy)}
+.map-card{margin-top:20px}
+.map-facade{background:var(--bg);border:1px solid var(--line);border-radius:4px;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.map-facade iframe,.lite-yt iframe{width:100%;height:320px;border:0;display:block}
+.map-facade p{margin:.8em 0 0;color:var(--muted)}
+.lite-yt button{width:100%;aspect-ratio:16/9;background:#000 center/cover no-repeat;border:0;cursor:pointer;position:relative;border-radius:4px}
+.lite-yt button span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c00;border-radius:12px}
+.lite-yt button span::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+table.census{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95rem}
+table.census th,table.census td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left}
+table.census td{font-weight:700;color:var(--navy);text-align:right;white-space:nowrap}
+.facts.market{border-left-color:var(--red)}
