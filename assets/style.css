@@ -169,3 +169,5 @@ table.census{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.95r
 table.census th,table.census td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left}
 table.census td{font-weight:700;color:var(--navy);text-align:right;white-space:nowrap}
 .facts.market{border-left-color:var(--red)}
+.page-hero{margin:0 0 1.4em}
+.page-hero img{display:block;width:100%;height:auto;border-radius:4px}
